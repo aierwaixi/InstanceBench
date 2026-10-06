@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+data/full/
+data/raw/
+predictions/
+checkpoints/
+*.zip
+

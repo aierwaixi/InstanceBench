@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "dense_expressions": 25077,
+    "images": 6194,
+    "main_expressions": 18528,
+    "targets": 9264
+  },
+  "mask_archive": {
+    "entries": 9264,
+    "sha256": "18e05d168205919360b4a75919582c2c3c804c308341a10bfd1f44e4be1ed764",
+    "size_bytes": 9692763
+  },
+  "identity_evaluation": {
+    "candidate_inventory_tces": 2918,
+    "eligible_tces": 2867,
+    "candidate_mask_archive": {
+      "entries": 8920,
+      "sha256": "5fb6f766d17b479ca73b095640af25116a67ec01889450a973726613f02832c1",
+      "size_bytes": 6761914
+    }
+  },
+  "private_workflow_files_included": false,
+  "source_images_redistributed": false,
+  "split_tces_id_counts": {
+    "test": 2918,
+    "train": 4896,
+    "validation": 1450
+  },
+  "status": "PASS",
+  "version": "instancebench_final_v1_1_20260925"
+}

@@ -1,0 +1,32 @@
+{
+  "benchmark_version": "instancebench_final_v1_1_20260925",
+  "primary_view": "core",
+  "data_manifest": "tces.jsonl",
+  "diagnostic_view": "dense",
+  "headline_metrics": ["miou", "all_at_0.7", "all_target_id"],
+  "iou_thresholds": [0.5, 0.7, 0.8, 0.9],
+  "identity_assignment": {
+    "score": "intersection / sqrt(prediction_area * candidate_area)",
+    "min_score": 0.1,
+    "min_margin": 0.05,
+    "eligible_min_same_class_candidates": 2,
+    "eligibility": "complete_same_class_candidate_inventory"
+  },
+  "aggregation": {
+    "miou": "macro_over_expressions",
+    "oiou": "micro_intersection_over_union",
+    "worst_path_iou": "macro_over_tces_of_minimum_expression_iou",
+    "all_at_threshold": "all_evaluated_expressions_in_tces_must_pass",
+    "set_unit": "target_centric_expression_set"
+  },
+  "missing_or_invalid_prediction": {
+    "iou": 0,
+    "identity": "unresolved"
+  },
+  "required_report_counts": [
+    "images",
+    "targets",
+    "expressions",
+    "eligible_tces"
+  ]
+}

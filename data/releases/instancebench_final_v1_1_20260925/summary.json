@@ -1,0 +1,92 @@
+{
+  "canonical_category_counts_core": {
+    "multi_anchor_composition/multi_anchor_relation": 1669,
+    "multi_anchor_composition/nested_grounding": 531,
+    "negation_or_exclusion": 1773,
+    "same_class_selection/extremal": 2009,
+    "same_class_selection/ordinal": 1176,
+    "same_class_selection/relative_selection": 510,
+    "same_class_selection/subgroup_based": 1072,
+    "single_anchor_relation": 5465,
+    "target_centric_visual_evidence": 4323
+  },
+  "canonical_category_counts_dense": {
+    "multi_anchor_composition/multi_anchor_relation": 2181,
+    "multi_anchor_composition/nested_grounding": 684,
+    "negation_or_exclusion": 2330,
+    "same_class_selection/extremal": 2961,
+    "same_class_selection/ordinal": 1447,
+    "same_class_selection/relative_selection": 618,
+    "same_class_selection/subgroup_based": 1331,
+    "single_anchor_relation": 7340,
+    "target_centric_visual_evidence": 6185
+  },
+  "categories": 221,
+  "counts": {
+    "dense_expressions": 25077,
+    "images": 6194,
+    "main_expressions": 18528,
+    "targets": 9264
+  },
+  "family_counts": {
+    "multi_anchor_composition": 2865,
+    "negation_or_exclusion": 2330,
+    "same_class_selection": 6357,
+    "single_anchor_relation": 7340,
+    "target_centric_visual_evidence": 6185
+  },
+  "frozen_at_utc": "2026-09-24T16:45:35.305163+00:00",
+  "role_counts": {
+    "minimal": 9278,
+    "paraphrase": 3455,
+    "same_target_variant": 12344
+  },
+  "source_counts": {
+    "images": {
+      "coco_refcoco": 2147,
+      "openimages": 4047
+    },
+    "targets": {
+      "coco_refcoco": 4930,
+      "openimages": 4334
+    }
+  },
+  "split_policy": "exclusive physical-image assignment; frozen test; validation priority for train-validation overlaps",
+  "split_stats_exclusive": {
+    "test": {
+      "categories": 221,
+      "dense_expressions": 7370,
+      "images": 2000,
+      "main_expressions": 5836,
+      "targets": 2918
+    },
+    "train": {
+      "categories": 217,
+      "dense_expressions": 14083,
+      "images": 3299,
+      "main_expressions": 9792,
+      "targets": 4896
+    },
+    "validation": {
+      "categories": 220,
+      "dense_expressions": 3624,
+      "images": 895,
+      "main_expressions": 2900,
+      "targets": 1450
+    }
+  },
+  "status": "FROZEN",
+  "subtype_counts": {
+    "multi_anchor_composition/multi_anchor_relation": 2181,
+    "multi_anchor_composition/nested_grounding": 684,
+    "negation_or_exclusion/none": 2330,
+    "same_class_selection/extremal": 2961,
+    "same_class_selection/ordinal": 1447,
+    "same_class_selection/relative_selection": 618,
+    "same_class_selection/subgroup_based": 1331,
+    "single_anchor_relation/orientation_relation": 196,
+    "single_anchor_relation/spatial_relation": 7144,
+    "target_centric_visual_evidence/none": 6185
+  },
+  "version": "instancebench_final_v1_1_20260925"
+}

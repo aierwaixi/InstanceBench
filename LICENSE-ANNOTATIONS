@@ -1,0 +1,25 @@
+InstanceBench Annotations License
+
+Copyright (c) 2026 InstanceBench Authors
+
+Except for the third-party materials excluded below, the newly authored
+InstanceBench annotations, referring-expression text, taxonomy, documentation,
+and release metadata in this repository are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
+
+Canonical license URL:
+https://creativecommons.org/licenses/by/4.0/
+
+Full legal code:
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Recommended attribution:
+
+  InstanceBench Authors, "InstanceBench: Diagnosing Referential Reasoning and
+  Target Identity in Referring Expression Segmentation," InstanceBench v1,
+  2026. https://github.com/aierwaixi/InstanceBench
+
+Third-party source images and upstream annotations are not licensed under
+CC BY 4.0 by this repository. They remain subject to the original COCO,
+RefCOCO-family, Open Images, and other applicable upstream terms identified in
+the release metadata. Source images are not redistributed in this repository.

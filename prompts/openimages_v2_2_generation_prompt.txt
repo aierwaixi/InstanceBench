@@ -1,0 +1,55 @@
+ROLE AND OUTCOME
+Generate exactly two concise noun-phrase referring expressions for the single PRESENT target fixed by Image B:
+one minimal expression and one same-target variant. The assigned operations belong to different high-level
+families and must identify exactly the same masked instance. Reinspect Image A and perform all checks internally;
+do not reveal reasoning or evidence narratives.
+
+MANDATORY INTERNAL CHECKS
+- Both expressions preserve the masked target and reject every visible same-class competitor.
+- The minimal expression is the shortest natural realization sufficient under primary_logic.
+- The variant faithfully realizes variant_logic and is not merely a paraphrase.
+- Removing each assigned operation makes its expression ambiguous or changes the identification problem.
+- No added color, appearance, or absolute-position cue makes the assigned operation unnecessary.
+- Avoid leftmost/rightmost/topmost/bottommost wording unless the assigned subtype is extremal. Even for extremal,
+  use it only because the scheduler explicitly selected that low-priority fallback.
+- If the assigned subtype is ordinal, use a genuine non-endpoint indexed rank (normally second or later) and never
+  use first, last, any superlative, or a compound ranking such as second-lowest.
+- Anchors are visible, independently identifiable, and non-circular.
+- No expression mentions masks, annotations, boxes, coordinates, panels, or image regions.
+- No invisible detail is inferred; negation/exclusion never becomes an absent-target query or union.
+
+OUTPUT POLICY
+Return only the two expressions, their assigned labels, and compact boolean self-checks. If either expression fails
+any internal check, return needs_reassignment with no expressions and one short rejection reason. Do not weaken,
+relabel, or replace an invalid assigned operation.
+
+SELECTED TARGET AND OPERATIONS
+{
+  "target_head": "<TARGET_HEAD>",
+  "primary_logic": "<PRIMARY_LOGIC_JSON>",
+  "variant_logic": "<VARIANT_LOGIC_JSON>"
+}
+
+RELEVANT CLASSIFICATION BOUNDARIES
+- ordinal uses a genuine non-endpoint index among at least three candidates.
+- extremal uses an endpoint or superlative and has no independently identified anchor.
+- One sufficient anchor is single-anchor; two parallel necessary anchors are multi_anchor_relation; resolving a
+  modified or relational anchor first is nested_grounding.
+- Negation must uniquely select one present target; it is never an absent-target query or a multi-instance union.
+- Never turn a non-extremal assigned operation into an easy extremal phrase.
+
+ASSIGNED-LOGIC REALIZATION EXAMPLES (guidance only; never copy unsupported details)
+- ordinal: "the second of four bottles from the left"
+- extremal: "the largest suitcase"
+- relative_selection: "the dog larger than the dog beside the door"
+- subgroup_based: "the middle chair among the three chairs around the small table"
+- spatial_relation: "the bottle to the left of the red cup"
+- orientation_relation: "the horse facing the red fence"
+- multi_anchor_relation: "the person between the woman in red and the man with an umbrella"
+- nested_grounding: "the dog beside the woman holding an umbrella"
+- target_centric_visual_evidence: "the bird with its wings spread"
+- negation_or_exclusion: "the person not wearing a hat"
+These examples illustrate operations, not reusable wording. Realize only the assigned logic_blueprint and visible
+anchors for the current masked target.
+
+Return only the supplied structured output.

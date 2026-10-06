@@ -1,0 +1,4 @@
+# Dependencies for the public mask evaluator and sample visualizer.
+numpy>=1.24
+Pillow>=9.5
+pycocotools>=2.0.7

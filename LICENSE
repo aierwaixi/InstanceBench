@@ -1,0 +1,12 @@
+InstanceBench uses separate licenses by material type.
+
+1. Source code is licensed under the MIT License. See LICENSE-CODE.
+2. Newly authored InstanceBench annotations, expression text, taxonomy,
+   documentation, and release metadata are licensed under the Creative Commons
+   Attribution 4.0 International License (CC BY 4.0). See
+   LICENSE-ANNOTATIONS.
+3. Third-party source images and upstream annotations are excluded from these
+   grants and remain governed by their original terms. Source images are not
+   redistributed by this repository.
+
+When a file contains a more specific license notice, that notice controls.
